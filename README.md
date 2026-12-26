@@ -1,4 +1,4 @@
-# Aarohan (आरोहण) — Evidence-Based Technical Hiring Platform
+# Aarohan — Evidence-Based Technical Hiring Platform
 
 A skill-first technical hiring and evidence-based candidate evaluation platform. Aarohan replaces memorized LeetCode puzzles and 15-hour unpaid homework assignments with bounded, production-grade work simulations, sandboxed AI developer assistants, and auditable evidence dossiers.
 
@@ -7,7 +7,6 @@ A skill-first technical hiring and evidence-based candidate evaluation platform.
 ## Design System & Aesthetic Principles
 
 - **Editorial Developer-Tool meets Swiss Grid:** Built to the visual standards of Linear, Stripe Docs, and Vercel. Calm, confident, restrained.
-- **Strictly No "AI Slop":** Zero neon purple/cyan gradients, floating glassmorphic blobs, 3D generic illustrations, or pulsing badges.
 - **Palette:**
   - **Canvas:** `#FFFFFF` primary canvas with `#F7F8FA` and `#F3F4F6` subtle surface and grid contrast.
   - **Hairline Borders:** Crisp `1px solid #E5E7EB` structural borders instead of heavy drop shadows.
